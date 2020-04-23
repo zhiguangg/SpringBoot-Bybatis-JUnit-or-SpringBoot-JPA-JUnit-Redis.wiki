@@ -10,3 +10,9 @@ Java home: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.242.b08-0.el7_7.x86_64/jre
 Default locale: en_US, platform encoding: UTF-8
 OS name: "linux", version: "3.10.0-327.el7.x86_64", arch: "amd64", family: "unix"
 
+* go to https://start.spring.io/, create a starter project and download it to local machine  
+* project: maven project    language: java    SpringBoot: 2.2.6    dependencies: web
+* mv downloaded zip file to eclipse workspace, unzip, import existing maven project into Eclipse
+*  
+
+
