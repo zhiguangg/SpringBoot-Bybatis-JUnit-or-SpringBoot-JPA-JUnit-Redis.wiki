@@ -9,7 +9,7 @@ Welcome to the SpringBoot wiki!
 * Default locale: en_US, platform encoding: UTF-8
 * OS: CentOS 7. OS name: "linux", version: "3.10.0-327.el7.x86_64", arch: "amd64", family: "unix"
 
-Method A. Steps to create a spring boot project using spring initilizr:
+Method A. Steps to create a spring boot project using spring initializr:
 * go to https://start.spring.io/, create a starter project and download it to local machine  
 * project: maven project    language: java    SpringBoot: 2.2.6    dependencies: web
 * mv downloaded zip file to eclipse workspace, unzip, import existing maven project into Eclipse
