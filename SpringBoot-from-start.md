@@ -1,6 +1,6 @@
 Welcome to the SpringBoot wiki!
 
-### Basic Setup 
+### Basic Environment 
 * Eclipse IDE for Enterprise Java Developers. Version: 2020-03 (4.15.0) Build id: 20200313-1211
 * Apache Maven 3.0.5 (Red Hat 3.0.5-17)
 * Maven home: /opt/maven
