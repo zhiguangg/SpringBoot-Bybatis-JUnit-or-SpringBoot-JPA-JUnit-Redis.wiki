@@ -19,4 +19,5 @@ Method B. Steps to create a spring boot project using Spring Tools4
 * choose type (maven), Java Version (8), packaging(jar), Language(Java), Group, artifact,  -> Next 
 
 ### configuration -- resources: application.yml, application.yaml, application.properties
-  .yml grammar: 
+  .yml grammar: [YAML Ain't Markup Language](https://yaml.org/spec/1.2/spec.html)
+
