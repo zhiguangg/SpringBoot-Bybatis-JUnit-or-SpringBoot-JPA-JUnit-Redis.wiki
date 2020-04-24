@@ -20,4 +20,4 @@ Method B. Steps to create a spring boot project using Spring Tools4
 * Eclipse -> File -> New -> Other, select Spring Boot -> Spring Starter Project -> Next
 * choose type (maven), Java Version (8), packaging(jar), Language(Java), Group, artifact,  -> Next 
 
-
+### configuration -- resources: application.yml, application.yaml, application.properties
