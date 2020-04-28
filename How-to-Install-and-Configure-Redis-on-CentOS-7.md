@@ -20,6 +20,7 @@ Start by enabling the Remi repository by running the following commands in your 
 Install the Redis package by typing:
 
 * `sudo yum install redis`
+
 Once the installation is completed, start the Redis service and enable it to start automatically on boot with:
 
 * `sudo systemctl start redis`
