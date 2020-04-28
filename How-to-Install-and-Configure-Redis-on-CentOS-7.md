@@ -1,4 +1,5 @@
-Source: [Source Link](https://linuxize.com/post/how-to-install-and-configure-redis-on-centos-7/)
+[Link](https://linuxize.com/post/how-to-install-and-configure-redis-on-centos-7/)
+
 Redis is an open-source in-memory data structure store. It can be used as a database, cache and message broker and supports various data structures such as Strings, Hashes, Lists, Sets, etc. Redis provides high availability via Redis Sentinel including monitoring, notifications Automatic failover. It also provides automatic partitioning across multiple Redis nodes with Redis Cluster.
 
 This tutorial explains how to install and configure Redis on a CentOS 7 server.
