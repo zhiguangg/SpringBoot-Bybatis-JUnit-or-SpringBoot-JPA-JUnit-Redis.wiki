@@ -25,6 +25,7 @@ Method B. Steps to create a spring boot project using Spring Tools4
 ### configuration -- resources: application.yml, application.yaml, application.properties
   .yml grammar: [YAML Ain't Markup Language](https://yaml.org/spec/1.2/spec.html)
 
+### Install MySQL on CentOS 7 [Steps](https://github.com/zhiguangg/SpringBoot-Bybatis-JUnit-or-JPA-JUnit-Redis/wiki/Install-MySQL-CentOS)
 ### Integrate Mybatis --  Version 2.1.1 
 ### Integrate JUnit --
 ### Redis -- 
