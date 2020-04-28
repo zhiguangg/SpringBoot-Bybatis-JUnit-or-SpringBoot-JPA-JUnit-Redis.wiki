@@ -21,3 +21,5 @@ Method B. Steps to create a spring boot project using Spring Tools4
 ### configuration -- resources: application.yml, application.yaml, application.properties
   .yml grammar: [YAML Ain't Markup Language](https://yaml.org/spec/1.2/spec.html)
 
+### Integrate Mybatis --  
+### Integrate JUnit --
