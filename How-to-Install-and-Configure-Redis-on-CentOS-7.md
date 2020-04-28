@@ -18,6 +18,7 @@ Start by enabling the Remi repository by running the following commands in your 
 * `sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
 * `sudo yum-config-manager --enable remi`
 
+=>>since the repos are already installed and enabled during earlier installation on CentOS 7, just need to perform the following:
 Install the Redis package by typing:
 * `sudo yum install redis`
 
