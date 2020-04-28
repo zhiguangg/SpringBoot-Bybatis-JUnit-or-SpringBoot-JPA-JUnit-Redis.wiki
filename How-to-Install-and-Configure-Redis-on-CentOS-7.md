@@ -31,7 +31,7 @@ To check the status of the service enter the following command:
 * `sudo systemctl status redis`
 
 You should see something like the following:
-● redis.service - Redis persistent key-value database
+* redis.service - Redis persistent key-value database
 Loaded: loaded (/usr/lib/systemd/system/redis.service; enabled; vendor preset: disabled)
 Drop-In: /etc/systemd/system/redis.service.d
         └─limit.conf
@@ -55,7 +55,7 @@ Locate the line that begins with bind 127.0.0.1 and add your server private IP a
 /etc/redis.conf
 ### IF YOU ARE SURE YOU WANT YOUR INSTANCE TO LISTEN TO ALL THE INTERFACES
 ### JUST COMMENT THE FOLLOWING LINE.
-### ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+### ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 bind 127.0.0.1 192.168.121.233
 Copy
 Make sure you replace 192.168.121.233 with your IP address. Save the file and close the editor.
