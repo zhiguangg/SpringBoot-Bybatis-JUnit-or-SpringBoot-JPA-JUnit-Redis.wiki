@@ -15,19 +15,19 @@ The installation is pretty straightforward, just follow the steps below:
 Start by enabling the Remi repository by running the following commands in your SSH terminal:
 
 `sudo yum install epel-release yum-utils`
-* sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
-* sudo yum-config-manager --enable remi
+`sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm`
+`sudo yum-config-manager --enable remi`
 Install the Redis package by typing:
 
-sudo yum install redis
+`sudo yum install redis`
 Once the installation is completed, start the Redis service and enable it to start automatically on boot with:
 
-sudo systemctl start redis
-sudo systemctl enable redis
+`sudo systemctl start redis`
+`sudo systemctl enable redis`
 Created symlink from /etc/systemd/system/multi-user.target.wants/redis.service to /usr/lib/systemd/system/redis.service.
 To check the status of the service enter the following command:
 
-sudo systemctl status redis
+`sudo systemctl status redis`
 You should see something like the following:
 
 ● redis.service - Redis persistent key-value database
@@ -49,7 +49,7 @@ Perform the following steps only if you want to connect to your Redis server fro
 
 To configure Redis to accept remote connections open the Redis configuration file with your text editor:
 
-sudo nano /etc/redis.conf
+`sudo nano /etc/redis.conf`
 Locate the line that begins with bind 127.0.0.1 and add your server private IP address after 127.0.0.1.
 
 /etc/redis.conf
@@ -62,15 +62,15 @@ Make sure you replace 192.168.121.233 with your IP address. Save the file and cl
 
 Restart the Redis service for changes to take effect:
 
-sudo systemctl restart redis
+`sudo systemctl restart redis`
 Use the following ss command to verify that the Redis server is listening on your private interface on port 6379:
 
 
-ss -an | grep 6379
+`ss -an | grep 6379`
 You should see something like below:
 
-tcp    LISTEN     0      128    192.168.121.233:6379            *:*
-tcp    LISTEN     0      128    127.0.0.1:6379                  *:*
+`tcp    LISTEN     0      128    192.168.121.233:6379            *:*`
+`tcp    LISTEN     0      128    127.0.0.1:6379                  *:*`
 Next, you’ll need to add a firewall rule that enables traffic from your remote machines on TCP port 6379.
 
 Assuming you are using FirewallD to manage your firewall and you want to allow access from the 192.168.121.0/24 subnet you would run the following commands:
@@ -88,10 +88,10 @@ Make sure your firewall is configured to accept connections only from trusted IP
 
 To verify that everything is set up properly, you can try to ping the Redis server from your remote machine using the redis-cli utility which provides a command-line interface to a Redis server:
 
-redis-cli -h <REDIS_IP_ADDRESS> ping
+`redis-cli -h <REDIS_IP_ADDRESS> ping`
 The command should return a response of PONG:
 
-
 PONG
+
 Conclusion
 Congratulations, you have successfully installed Redis on your CentOS 7 server. To learn more about how to use Redis, visit their official documentation page.
