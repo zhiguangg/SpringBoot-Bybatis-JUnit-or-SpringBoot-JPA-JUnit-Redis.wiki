@@ -53,9 +53,10 @@ To configure Redis to accept remote connections open the Redis configuration fil
 
 Locate the line that begins with bind 127.0.0.1 and add your server private IP address after 127.0.0.1.
 /etc/redis.conf
-### IF YOU ARE SURE YOU WANT YOUR INSTANCE TO LISTEN TO ALL THE INTERFACES
-### JUST COMMENT THE FOLLOWING LINE.
-### ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+IF YOU ARE SURE YOU WANT YOUR INSTANCE TO LISTEN TO ALL THE INTERFACES
+JUST COMMENT THE FOLLOWING LINE.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 bind 127.0.0.1 192.168.121.233
 Copy
 Make sure you replace 192.168.121.233 with your IP address. Save the file and close the editor.
