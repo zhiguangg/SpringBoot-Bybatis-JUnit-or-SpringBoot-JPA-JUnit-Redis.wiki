@@ -14,7 +14,7 @@ The installation is pretty straightforward, just follow the steps below:
 
 Start by enabling the Remi repository by running the following commands in your SSH terminal:
 
-* sudo yum install epel-release yum-utils
+`sudo yum install epel-release yum-utils`
 * sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
 * sudo yum-config-manager --enable remi
 Install the Redis package by typing:
