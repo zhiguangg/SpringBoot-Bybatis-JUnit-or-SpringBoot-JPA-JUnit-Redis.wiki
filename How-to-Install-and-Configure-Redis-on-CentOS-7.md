@@ -28,7 +28,7 @@ Once the installation is completed, start the Redis service and enable it to sta
 Created symlink from /etc/systemd/system/multi-user.target.wants/redis.service to /usr/lib/systemd/system/redis.service.
 
 To check the status of the service enter the following command:
-`sudo systemctl status redis`
+* `sudo systemctl status redis`
 
 You should see something like the following:
 ● redis.service - Redis persistent key-value database
