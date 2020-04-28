@@ -1,30 +1,29 @@
-Home / Getting Started with MySQL / Install MySQL CentOS
+[Original Page Link](https://www.mysqltutorial.org/install-mysql-centos/)
+
 Install MySQL CentOS
 
- 
 Summary: in this tutorial, you will learn step by step how to install MySQL 8 on CentOS 7.
 
 To install MySQL 8 on CentOS 7, you follow these steps:
 
 Step 1. Setup Yum repository
 Execute the following command to enable MySQL yum repository on CentOS:
+* `rpm -Uvh https://repo.mysql.com/mysql80-community-release-el7-3.noarch.rpm`
 
-rpm -Uvh https://repo.mysql.com/mysql80-community-release-el7-3.noarch.rpm
 Step 2. Install MySQL 8 Community Server
 Since the MySQL yum repository has multiple repositories configuration for multiple MySQL versions, you need to disable all repositories in mysql repo file:
+* `sed -i 's/enabled=1/enabled=0/' /etc/yum.repos.d/mysql-community.repo`
 
-sed -i 's/enabled=1/enabled=0/' /etc/yum.repos.d/mysql-community.repo
 And execute the following command to install MySQL 8:
+* `yum --enablerepo=mysql80-community install mysql-community-server`
 
-yum --enablerepo=mysql80-community install mysql-community-server
 Step 3. Start MySQL Service
 Use this command to start mysql service:
+* `service mysqld start`
 
-service mysqld start
 Step 4. Show the default password for root user
 When you install MySQL 8.0, the root user account is granted a temporary password. To show the password of the root user account, you use this command:
-
-grep "A temporary password" /var/log/mysqld.log
+* `grep "A temporary password" /var/log/mysqld.log`
 Here is the output:
 
 [Note] A temporary password is generated for root@localhost: hjkygMukj5+t783
@@ -32,8 +31,7 @@ Note that your temporary password will be different. You will need this password
 
 Step 5. MySQL Secure Installation
 Execute the command mysql_secure_installation to secure MySQL server:
-
-mysql_secure_installation
+`mysql_secure_installation`
 It will prompt you for the current password of the root account:
 
 Enter password for user root:
@@ -52,17 +50,18 @@ Disallow root login remotely? (Press y|Y for Yes, any other key for No) : y
 Remove test database and access to it? (Press y|Y for Yes, any other key for No) : y
 
 Reload privilege tables now? (Press y|Y for Yes, any other key for No) : y
+
 Step 6. Restart and enable the MySQL service
 Use the following command to restart the mysql service:
+* `service mysqld restart`
 
-service mysqld restart
 and autostart mysql service on system’s startup:
+* `chkconfig mysqld on`
 
-chkconfig mysqld on
 Step 7. Connect to MySQL
 Use this command to connect to MySQL server:
+* `mysql -u root -p`
 
-mysql -u root -p
 It will prompt you for the password of the root user. You type the password and press Enter:
 
 Enter password:
